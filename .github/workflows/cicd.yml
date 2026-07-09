@@ -59,7 +59,7 @@ jobs:
 
   deploy_stage:
     runs-on: ubuntu-latest
-    needs: project_build
+    needs: build_stage
   
     steps:
       - name: Download Deployment Package
