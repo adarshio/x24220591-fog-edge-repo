@@ -1,12 +1,18 @@
 branch-defaults:
   default:
     environment: Fogedgeebx24220591-env
+  main:
+    environment: X24220591-fog-edge-eb-env
 environment-defaults:
   Fogedgeebx24220591-env:
     branch: null
     repository: null
+  X24220591-fog-edge-eb-env:
+    branch: null
+    repository: null
 global:
-  application_name: fog_edge_eb_x24220591
+  application_name: x24220591-fog-edge-eb
+  branch: null
   default_ec2_keyname: null
   default_platform: Python 3.11 running on 64bit Amazon Linux 2023
   default_region: us-east-1
@@ -15,5 +21,6 @@ global:
   platform_name: null
   platform_version: null
   profile: null
-  sc: null
+  repository: null
+  sc: git
   workspace_type: Application
